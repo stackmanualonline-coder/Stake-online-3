@@ -61,7 +61,7 @@ const TrendingGamesSection = () => {
   ];
 
   return (
-    <div className="bg-gradient-to-b from-slate-900 via-gray-900 to-black  sm:py-4 relative overflow-hidden">
+    <div className="  sm:py-4 relative overflow-hidden">
       <div className="max-w-7xl mx-auto  relative">
         <TrendingHeader />
         <TrendingGrid games={trendingGames} />

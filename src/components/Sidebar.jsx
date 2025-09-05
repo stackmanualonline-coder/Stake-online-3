@@ -6,11 +6,11 @@ const Sidebar = ({ isOpen, onClose }) => {
   return (
     <>
       {/* Mobile Sidebar */}
-      <div className={`fixed lg:hidden inset-y-0 left-0 z-[1000] w-72 bg-gradient-to-b from-slate-900 via-gray-900 to-black border-r border-orange-500/30 transform transition-all duration-300 ease-in-out shadow-2xl ${
+      <div className={`fixed lg:hidden inset-y-0 left-0 z-[1000] w-72 bg-gradient-to-b from-[#4f003f] via-[#4f003f] to-black border-r border-purple-500/30 transform transition-all duration-300 ease-in-out shadow-2xl ${
         isOpen ? 'translate-x-0' : '-translate-x-full'
       }`}>
         <div className="flex flex-col h-full backdrop-blur-sm">
-          <div className="flex items-center justify-between p-6 border-b border-orange-500/30">
+          <div className="flex items-center justify-between p-6 border-b border-purple-500/30">
             <div className="flex items-center justify-center space-x-3">
               <span className="text-xl font-bold bg-gradient-to-r from-orange-400 to-yellow-500 bg-clip-text text-transparent">
                 <img src={Logo} width={100} alt="" />
@@ -30,8 +30,8 @@ const Sidebar = ({ isOpen, onClose }) => {
       {/* Desktop Sidebar - Sticky */}
       <div className="hidden lg:block w-72 flex-shrink-0">
         <div className="sticky top-0 h-[calc(100vh)] overflow-hidden">
-          <div className="bg-gradient-to-b from-slate-900 via-gray-900 to-black border-r border-orange-500/30 h-full flex flex-col shadow-2xl">
-            <div className="p-6 border-b border-orange-500/30">
+          <div className="bg-gradient-to-b from-[#4f003f] via-[#4f003f] to-black border-r border-purple-500/30 h-full flex flex-col shadow-2xl">
+            <div className="p-6 border-b border-purple-500/30">
               <div className="flex justify-center items-center space-x-3">
                 <span className="flex justify-center w-auto items-center text-2xl font-bold bg-gradient-to-r from-orange-400 to-yellow-500 bg-clip-text text-transparent">
                   <img src={Logo} width={200} alt="" />
@@ -117,6 +117,14 @@ const SidebarContent = () => {
     { name: 'Terms & Policy', icon: Shield, color: 'text-orange-400' }
   ];
 
+  const handleTelegramClick = () => {
+    // WhatsApp channel link (Replace with your actual link)
+    const whatsappLink = 'https://wa.link/StakeHelpDesk'; // Change this to your WhatsApp number/channel link
+    
+     window.open(whatsappLink, '_blank');
+    // window.location.href = whatsappLink; // Redirect to WhatsApp
+  };
+
   return (
     <>
       {/* Scrollable Content with ref and proper containment */}
@@ -139,7 +147,7 @@ const SidebarContent = () => {
               className={`group flex items-center justify-between px-4 py-3 rounded-xl cursor-pointer transition-all duration-150 ease-out ${
                 sport.active 
                   ? `bg-gradient-to-r ${sport.color} shadow-lg shadow-orange-500/25` 
-                  : 'hover:bg-orange-500/10 hover:shadow-md border border-transparent hover:border-orange-500/30'
+                  : 'hover:bg-orange-500/10 hover:shadow-md border border-transparent hover:border-purple-500/30'
               }`}
             >
               <div className="flex items-center space-x-3">
@@ -179,7 +187,7 @@ const SidebarContent = () => {
               return (
                 <div 
                   key={index} 
-                  className="group flex items-center justify-between px-4 py-3 rounded-xl cursor-pointer hover:bg-orange-500/10 border border-transparent hover:border-orange-500/30 transition-all duration-150 ease-out hover:shadow-md"
+                  className="group flex items-center justify-between px-4 py-3 rounded-xl cursor-pointer hover:bg-orange-500/10 border border-transparent hover:border-purple-500/30 transition-all duration-150 ease-out hover:shadow-md"
                 >
                   <div className="flex items-center space-x-3">
                     <div className="w-8 h-8 bg-gray-700/50 rounded-lg flex items-center justify-center group-hover:bg-orange-500/20 transition-colors duration-150 ease-out">
@@ -207,7 +215,7 @@ const SidebarContent = () => {
               return (
                 <div 
                   key={index} 
-                  className="group flex items-center justify-between px-4 py-3 rounded-xl cursor-pointer hover:bg-orange-500/10 border border-transparent hover:border-orange-500/30 transition-all duration-150 ease-out hover:shadow-md"
+                  className="group flex items-center justify-between px-4 py-3 rounded-xl cursor-pointer hover:bg-orange-500/10 border border-transparent hover:border-purple-500/30 transition-all duration-150 ease-out hover:shadow-md"
                 >
                   <div className="flex items-center space-x-3">
                     <div className="w-8 h-8 bg-gray-700/50 rounded-lg flex items-center justify-center group-hover:bg-orange-500/20 transition-colors duration-150 ease-out">
@@ -226,8 +234,10 @@ const SidebarContent = () => {
       </div>
 
       {/* Enhanced Bottom Section */}
-      <div className="p-4 border-t border-orange-500/30 bg-gray-800/50 flex-shrink-0">
-        <button className="w-full bg-gradient-to-r from-orange-500 to-yellow-600 hover:from-orange-600 hover:to-yellow-700 text-white py-3 px-4 rounded-xl flex items-center justify-center space-x-3 transition-all duration-200 transform hover:scale-[1.02] shadow-lg hover:shadow-xl font-medium">
+      <div className="p-4 border-t border-purple-500/30 bg-gray-800/50 flex-shrink-0">
+        <button 
+        onClick={handleTelegramClick}
+        className="w-full bg-gradient-to-r from-orange-500 to-yellow-600 hover:from-orange-600 hover:to-yellow-700 text-white py-3 px-4 rounded-xl flex items-center justify-center space-x-3 transition-all duration-200 transform hover:scale-[1.02] shadow-lg hover:shadow-xl font-medium">
           <MessageCircle size={20} />
           <span>Follow on WhatsApp</span>
         </button>

@@ -2,7 +2,7 @@ import React from 'react';
 
 const Footer = () => {
   return (
-    <footer className="bg-slate-900 border-t border-orange-500/30">
+    <footer className="bg-[#4f003f] border-t border-purple-500/30">
       {/* Top Support Banner */}
       <div className="bg-gradient-to-r from-orange-500 to-yellow-600 py-3">
         <div className="container mx-auto px-4 text-center">
@@ -45,19 +45,19 @@ const Footer = () => {
           {/* Right Side - Logos */}
           <div className="flex justify-center lg:justify-end space-x-6">
             {/* GamCare Logo */}
-            <div className="w-16 h-16 bg-gray-800 rounded-lg flex items-center justify-center border border-orange-500/30 hover:border-orange-500/50 transition-colors">
+            <div className="w-16 h-16 bg-gray-800 rounded-lg flex items-center justify-center border border-purple-500/30 hover:border-orange-500/50 transition-colors">
               <span className="text-orange-300 text-xs font-bold">GamCare</span>
             </div>
             
             {/* 18+ Logo */}
-            <div className="w-16 h-16 bg-gray-800 rounded-lg flex items-center justify-center border border-orange-500/30 hover:border-orange-500/50 transition-colors">
+            <div className="w-16 h-16 bg-gray-800 rounded-lg flex items-center justify-center border border-purple-500/30 hover:border-orange-500/50 transition-colors">
               <span className="text-orange-300 text-2xl font-bold">18+</span>
             </div>
           </div>
         </div>
 
         {/* Description Text */}
-        <div className="mt-8 pt-6 border-t border-orange-500/30">
+        <div className="mt-8 pt-6 border-t border-purple-500/30">
           <p className="text-gray-400 text-sm leading-relaxed max-w-4xl">
             Stake-Manual Online-Hub provides a smooth and secure betting experience with a variety of reliable payment options. Whether you're placing 
             bets on casino games or sports, our platform ensures quick and hassle-free transactions. Enjoy the convenience of seamless 
@@ -66,7 +66,7 @@ const Footer = () => {
         </div>
 
         {/* Copyright */}
-        <div className="mt-6 pt-4 border-t border-orange-500/30 flex flex-col md:flex-row justify-between items-center">
+        <div className="mt-6 pt-4 border-t border-purple-500/30 flex flex-col md:flex-row justify-between items-center">
           <p className="text-gray-400 text-sm">
             © Copyright 2024. All Rights Reserved. Powered by Stake-Manual Online-Hub.
           </p>

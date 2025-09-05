@@ -54,17 +54,17 @@ body {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #003366; /* dark blue scrollbar thumb */
+  background: #4f003f; /* dark blue scrollbar thumb */
   border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #002244; /* even darker blue on hover */
+  background: #8e0072; /* even darker blue on hover */
 }
 
 /* For Firefox */
 * {
   scrollbar-width: thin;
-  scrollbar-color: #003366 #0a0a23;
+  scrollbar-color: #8e0072 #2f0727;
 }
 
